@@ -44,18 +44,3 @@ Bash         57 mins         ▓░░░░░░░░░░░░░░░░
 JSON         47 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.35 %
 Markdown     38 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.92 %
 ```
-
-### 🐱 Programming Partner
-
-<div align="center">
-  <img src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/giphy.gif" width="160" height="160" alt="Programming Cat" />
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="160" height="160" alt="Typing Cat" />
-</div>
-
-### 🤝 Connect With Me
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/kamil-baldyga/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</div>
